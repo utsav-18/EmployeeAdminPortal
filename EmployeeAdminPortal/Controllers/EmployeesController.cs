@@ -28,6 +28,8 @@ namespace EmployeeAdminPortal.Controllers
 
 
 
+
+        //Get Employee using ID
         [HttpGet]
         [Route("{id:guid}")]
         public IActionResult GetEmployeeById(Guid id)
