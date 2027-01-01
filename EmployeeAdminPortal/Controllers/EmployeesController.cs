@@ -46,9 +46,8 @@ namespace EmployeeAdminPortal.Controllers
 
 
 
-
+        //Add Employee
         [HttpPost]
-
         public IActionResult AddEmployee(AddEmployeeDto addEmployeeDto)
         {
             var employeeEntity = new Employee()
@@ -93,11 +92,7 @@ namespace EmployeeAdminPortal.Controllers
         }
 
 
-
-
-
-
-
+        
         [HttpDelete]
         [Route("{id:guid}")]
         public IActionResult DeleteEmployee(Guid id)
