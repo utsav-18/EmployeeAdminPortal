@@ -18,18 +18,13 @@ namespace EmployeeAdminPortal.Controllers
             this.dbContext = dbContext;
         }
 
-
-
-
-
+        //Get all Employees
         [HttpGet]
         public IActionResult GetAllEmployees()
         {
             var allEmployees = dbContext.Employees.ToList();
             return Ok(allEmployees);
         }
-
-
 
 
 
