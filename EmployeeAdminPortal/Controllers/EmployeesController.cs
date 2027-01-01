@@ -6,17 +6,26 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace EmployeeAdminPortal.Controllers
 {
+
+
     //localhost:xxx/api/employees
     [Route("api/[controller]")]
     [ApiController]
+
     public class EmployeesController : ControllerBase
     {
+
+        //Database 
         private readonly ApplicationDBContext dbContext;
 
+
+        //Database 
         public EmployeesController(ApplicationDBContext dbContext)
         {
             this.dbContext = dbContext;
         }
+
+
 
         //Get all Employees
         [HttpGet]
@@ -25,7 +34,6 @@ namespace EmployeeAdminPortal.Controllers
             var allEmployees = dbContext.Employees.ToList();
             return Ok(allEmployees);
         }
-
 
 
 
@@ -41,8 +49,6 @@ namespace EmployeeAdminPortal.Controllers
             }
             return Ok(employee);
         }
-
-
 
 
 
@@ -66,9 +72,7 @@ namespace EmployeeAdminPortal.Controllers
          }
 
 
-
-
-
+        //Update Employee by Id
         [HttpPut]
         [Route("{id:guid}")]
 
@@ -92,7 +96,7 @@ namespace EmployeeAdminPortal.Controllers
         }
 
 
-        
+        //Delete Employee by Id
         [HttpDelete]
         [Route("{id:guid}")]
         public IActionResult DeleteEmployee(Guid id)
