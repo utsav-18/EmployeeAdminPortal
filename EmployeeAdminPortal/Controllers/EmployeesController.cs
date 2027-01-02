@@ -55,7 +55,6 @@ namespace EmployeeAdminPortal.Controllers
 
         //Add Employee
         [HttpPost]
-        [Route("AddEmployee")]
         public IActionResult AddEmployee(AddEmployeeDto addEmployeeDto)
         {
             var employeeEntity = new Employee()
