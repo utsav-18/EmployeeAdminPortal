@@ -27,7 +27,7 @@ namespace EmployeeAdminPortal.Controllers
 
 
 
-        //Get all Employees
+        //API for Geting all the Employees
         [HttpGet]
         [Route("GetEmployee")]
         public IActionResult GetAllEmployees()
@@ -38,7 +38,7 @@ namespace EmployeeAdminPortal.Controllers
 
 
 
-        //Get Employee using ID
+        //API for Geting Employees by thier IDs
         [HttpGet]
         [Route("{id:guid}")]
         public IActionResult GetEmployeeById(Guid id)
@@ -53,7 +53,7 @@ namespace EmployeeAdminPortal.Controllers
 
 
 
-        //Add Employee
+        //API for Adding Employees 
         [HttpPost]
         public IActionResult AddEmployee(AddEmployeeDto addEmployeeDto)
         {
@@ -73,7 +73,7 @@ namespace EmployeeAdminPortal.Controllers
          }
 
 
-        //Update Employee by Id
+        //API for Updating Employees by thier Ids
         [HttpPut]
         [Route("{id:guid}")]
 
@@ -97,7 +97,7 @@ namespace EmployeeAdminPortal.Controllers
         }
 
 
-        //Delete Employee by Id
+        //API for Deleting Employees by thier Ids
         [HttpDelete]
         [Route("{id:guid}")]
         public IActionResult DeleteEmployee(Guid id)
