@@ -29,6 +29,7 @@ namespace EmployeeAdminPortal.Controllers
 
         //Get all Employees
         [HttpGet]
+        [Route("GetEmployee")]
         public IActionResult GetAllEmployees()
         {
             var allEmployees = dbContext.Employees.ToList();
@@ -54,6 +55,7 @@ namespace EmployeeAdminPortal.Controllers
 
         //Add Employee
         [HttpPost]
+        [Route("AddEmployee")]
         public IActionResult AddEmployee(AddEmployeeDto addEmployeeDto)
         {
             var employeeEntity = new Employee()
